@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cassiodoro – Informativa sulla privacy / Privacy policy</title>
+<meta name="description" content="Informativa sulla privacy dell'app Android Cassiodoro: registrazione e trascrizione vocale offline.">
+<style>
+  :root {
+    --bg: #fbf7ef; --fg: #221a14; --muted: #6e6358; --accent: #7e4e28; --card: #ffffff; --rule: #e6dccb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1b1713; --fg: #efe6da; --muted: #b3a798; --accent: #e0b07f; --card: #262019; --rule: #3a3128; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 Georgia, "Times New Roman", serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { border-bottom: 1px solid var(--rule); margin-bottom: 28px; padding-bottom: 16px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.25rem; margin: 34px 0 8px; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+  p, li { margin: 0 0 10px; }
+  .meta { color: var(--muted); font-size: .95rem; }
+  .lang { font-family: system-ui, sans-serif; font-size: .9rem; }
+  .lang a { color: var(--accent); }
+  .summary { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 18px; }
+  .summary li { margin-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 8px 0 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-family: system-ui, sans-serif; font-size: .85rem; color: var(--muted); font-weight: 600; }
+  code { font-size: .9em; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 56px 0 8px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Cassiodoro – Informativa sulla privacy</h1>
+  <p class="meta">Ultimo aggiornamento: 14 dicembre 2026 · Versione dell'app: 1.3</p>
+  <p class="lang"><a href="#en">English version below</a></p>
+</header>
+
+<section lang="it">
+  <div class="summary">
+    <p><strong>In sintesi</strong></p>
+    <ul>
+      <li>La registrazione, la trascrizione e la distinzione dei parlanti avvengono <strong>interamente sul tuo telefono</strong>.</li>
+      <li>Lo sviluppatore <strong>non raccoglie, non riceve e non conserva</strong> alcun dato: niente account, pubblicità, statistiche d'uso o segnalazioni automatiche di errori.</li>
+      <li>L'app usa Internet <strong>solo per scaricare i modelli</strong> di riconoscimento, quando lo chiedi tu. Audio e testi non vengono mai inviati.</li>
+      <li>I tuoi dati escono dal telefono solo se sei tu a esportarli o condividerli.</li>
+    </ul>
+  </div>
+
+  <h2>1. Chi siamo</h2>
+  <p>Cassiodoro (<code>com.dada.cassiodoro</code>) è un'app Android gratuita per registrare e trascrivere la voce senza connessione. Il titolare del trattamento è <strong>Davide Dall'Ara</strong>, contattabile all'indirizzo <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+
+  <h2>2. Dati trattati sul dispositivo</h2>
+  <p>Per funzionare, l'app crea e usa questi dati, che restano nella memoria del telefono:</p>
+  <table>
+    <tr><th>Dato</th><th>Uso</th><th>Dove si trova</th></tr>
+    <tr><td>Audio del microfono</td><td>Registrazione e trascrizione</td><td>File WAV nella cartella dell'app <code>Android/data/…/files/Music</code></td></tr>
+    <tr><td>Trascrizioni, nomi dei parlanti, modifiche</td><td>Archivio, ricerca, esportazione</td><td>Memoria interna dell'app, non accessibile ad altre app</td></tr>
+    <tr><td>File audio che apri</td><td>Trascrizione e, se lo chiedi, distinzione dei parlanti</td><td>Restano dove sono: l'app conserva solo il permesso di lettura finché non elimini la trascrizione</td></tr>
+    <tr><td>Impostazioni (lingua, modello scelto)</td><td>Preferenze</td><td>Memoria interna dell'app</td></tr>
+    <tr><td>Modelli di riconoscimento</td><td>Trascrizione e distinzione dei parlanti</td><td>Memoria interna dell'app</td></tr>
+  </table>
+  <p>Questi dati non vengono trasmessi allo sviluppatore né a terzi. La "distinzione dei parlanti" calcola un'impronta della voce solo durante l'analisi, in memoria, per raggruppare i turni di parola: l'impronta non viene salvata né usata per riconoscere persone in altre registrazioni.</p>
+
+  <h2>3. Connessioni a Internet</h2>
+  <p>L'app si connette a Internet solo quando scarichi un modello, dalla schermata iniziale, da <em>Modelli e lingua</em> o dalla funzione <em>Distingui parlanti</em>. I file provengono da <strong>Hugging Face</strong> (<code>huggingface.co</code>, <a href="https://huggingface.co/privacy">informativa</a>).</p>
+  <p>Come per qualsiasi download, questo servizio riceve le informazioni tecniche della richiesta (indirizzo IP, tipo di dispositivo) secondo la propria informativa. La richiesta non contiene audio, testo o identificativi dell'utente. Dopo il download l'app funziona senza connessione.</p>
+
+  <h2>4. Esportazione e condivisione</h2>
+  <p>Quando esporti una trascrizione (TXT, Markdown, PDF, Word), il file viene salvato nella cartella <code>Download/Cassiodoro</code> del telefono oppure passato all'app che scegli tu (email, Drive, messaggistica…). Da quel momento il file è gestito dalla destinazione scelta, secondo la sua informativa.</p>
+
+  <h2>5. Backup</h2>
+  <p>Registrazioni, trascrizioni e impostazioni sono <strong>escluse dal backup sul cloud di Google</strong>. Se trasferisci i dati direttamente su un nuovo telefono (via cavo o Wi-Fi locale, con lo strumento di Android), vengono copiati l'archivio, le registrazioni e le impostazioni; i modelli no, perché si riscaricano.</p>
+
+  <h2>6. Permessi</h2>
+  <table>
+    <tr><th>Permesso</th><th>Perché serve</th></tr>
+    <tr><td>Microfono</td><td>Registrare. Richiesto solo quando premi <em>Registra</em>.</td></tr>
+    <tr><td>Notifiche</td><td>Mostrare la registrazione in corso con il pulsante <em>Ferma</em>. Facoltativo.</td></tr>
+    <tr><td>Servizio in primo piano (microfono)</td><td>Continuare a registrare con l'app chiusa o lo schermo spento.</td></tr>
+    <tr><td>Mantieni attivo il dispositivo</td><td>Evitare interruzioni della registrazione a schermo spento.</td></tr>
+    <tr><td>Internet e stato della rete</td><td>Scaricare i modelli e avvisarti se sei su una rete a consumo.</td></tr>
+  </table>
+  <p>L'app non chiede accesso a contatti, posizione, fotocamera o all'intera memoria del telefono: i file audio si aprono con il selettore di sistema, scegliendoli uno per uno.</p>
+
+  <h2>7. Conservazione e cancellazione</h2>
+  <p>I dati restano sul telefono finché non li elimini. Puoi cancellare una trascrizione (ed eventualmente la sua registrazione) dall'archivio, eliminare i modelli dalla schermata <em>Modelli e lingua</em>, oppure rimuovere tutto disinstallando l'app o cancellandone i dati dalle impostazioni di Android. I file esportati in <code>Download</code> restano finché non li elimini tu.</p>
+
+  <p>Se registri altre persone, informale e chiedi il loro consenso quando la legge lo richiede: delle registrazioni che fai sei responsabile tu.</p>
+
+  <h2>8. Minori</h2>
+  <p>L'app non è rivolta specificamente ai minori e non raccoglie dati di alcun utente, minori compresi.</p>
+
+  <h2>9. I tuoi diritti</h2>
+  <p>Poiché lo sviluppatore non riceve né conserva dati personali, non dispone di dati da consultare, correggere o cancellare per tuo conto: il controllo è interamente tuo, sul tuo dispositivo. Restano validi i diritti previsti dal Regolamento (UE) 2016/679 (GDPR), incluso quello di presentare reclamo all'autorità di controllo (in Italia il Garante per la protezione dei dati personali).</p>
+
+  <h2>10. Modifiche</h2>
+  <p>Se l'app dovesse cambiare il modo in cui tratta i dati, questa pagina verrà aggiornata prima del rilascio della nuova versione, indicando la data dell'ultimo aggiornamento.</p>
+
+  <h2>11. Contatti</h2>
+  <p>Per domande su questa informativa scrivi a <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+</section>
+
+<hr>
+
+<section lang="en" id="en">
+  <h1>Cassiodoro – Privacy policy</h1>
+  <p class="meta">Last updated: December 14, 2026 · App version: 1.3</p>
+
+  <div class="summary">
+    <p><strong>Summary</strong></p>
+    <ul>
+      <li>Recording, transcription and speaker identification happen <strong>entirely on your phone</strong>.</li>
+      <li>The developer <strong>does not collect, receive or store</strong> any data: no accounts, ads, usage analytics or automatic crash reports.</li>
+      <li>The app uses the Internet <strong>only to download recognition models</strong>, when you ask it to. Audio and text are never sent.</li>
+      <li>Your data leaves the phone only if you export or share it yourself.</li>
+    </ul>
+  </div>
+
+  <h2>1. About</h2>
+  <p>Cassiodoro (<code>com.dada.cassiodoro</code>) is a free Android app that records and transcribes speech offline. The data controller is <strong>Davide Dall'Ara</strong>, reachable at <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+
+  <h2>2. Data processed on the device</h2>
+  <table>
+    <tr><th>Data</th><th>Purpose</th><th>Location</th></tr>
+    <tr><td>Microphone audio</td><td>Recording and transcription</td><td>WAV files in the app folder <code>Android/data/…/files/Music</code></td></tr>
+    <tr><td>Transcripts, speaker names, edits</td><td>Archive, search, export</td><td>App-private internal storage</td></tr>
+    <tr><td>Audio files you open</td><td>Transcription and, on request, speaker identification</td><td>They stay where they are; the app keeps read access only until you delete the transcript</td></tr>
+    <tr><td>Settings (language, selected model)</td><td>Preferences</td><td>App-private internal storage</td></tr>
+    <tr><td>Recognition models</td><td>Transcription and speaker identification</td><td>App-private internal storage</td></tr>
+  </table>
+  <p>None of this data is transmitted to the developer or to third parties. Speaker identification computes voice fingerprints only in memory during the analysis, to group turns of speech; they are neither stored nor used to recognize people across recordings.</p>
+
+  <h2>3. Internet connections</h2>
+  <p>The app connects to the Internet only when you download a model, from the home screen, from <em>Models and language</em> or from <em>Identify speakers</em>. Files come from <strong>Hugging Face</strong> (<code>huggingface.co</code>, <a href="https://huggingface.co/privacy">privacy policy</a>). As with any download, this service receives technical request information (IP address, device type) under its own policy. Requests contain no audio, text or user identifiers. After downloading, the app works offline.</p>
+
+  <h2>4. Export and sharing</h2>
+  <p>When you export a transcript (TXT, Markdown, PDF, Word), the file is saved to <code>Download/Cassiodoro</code> or handed to the app you choose. From then on it is governed by that destination's policy.</p>
+
+  <h2>5. Backup</h2>
+  <p>Recordings, transcripts and settings are <strong>excluded from Google cloud backup</strong>. A direct device-to-device transfer (cable or local Wi-Fi) copies the archive, recordings and settings, but not the models, which can be downloaded again.</p>
+
+  <h2>6. Permissions</h2>
+  <p>Microphone (to record, requested when you press <em>Record</em>); notifications (ongoing-recording notification, optional); microphone foreground service and wake lock (to keep recording with the app closed or the screen off); Internet and network state (to download models and warn you on metered networks). The app does not request contacts, location, camera or broad storage access.</p>
+
+  <h2>7. Retention and deletion</h2>
+  <p>Data stays on the phone until you delete it: from the archive, from <em>Models and language</em>, by clearing the app data in Android settings or by uninstalling the app. Files exported to <code>Download</code> remain until you delete them.</p>
+
+  <p>If you record other people, tell them and ask for their consent where the law requires it: you are responsible for the recordings you make.</p>
+
+  <h2>8. Children</h2>
+  <p>The app is not specifically directed to children and collects no data from any user, children included.</p>
+
+  <h2>9. Your rights</h2>
+  <p>Since the developer neither receives nor stores personal data, there is no data to access, correct or erase on your behalf: you are in full control on your device. Your rights under the EU General Data Protection Regulation, including the right to lodge a complaint with a supervisory authority, are unaffected.</p>
+
+  <h2>10. Changes</h2>
+  <p>If the app ever changes how it handles data, this page will be updated before the new version is released, with a new "last updated" date.</p>
+
+  <h2>11. Contact</h2>
+  <p>For questions about this policy, write to <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+</section>
+
+</main>
+</body>
+</html>
